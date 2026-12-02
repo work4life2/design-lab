@@ -1,0 +1,5 @@
+/* Elevated: surface lifted by the elevation tokens (soft/hard/glow all work). */
+[data-card='elevated'] .card { box-shadow: var(--shadow-md); }
+[data-elevation='border'][data-card='elevated'] .card, [data-elevation='none'][data-card='elevated'] .card { border: var(--border-w) solid var(--color-border); }
+[data-elevation='hard'][data-card='elevated'] .card { border: max(2px, var(--border-w)) solid var(--color-fg); }
+[data-card='elevated'] .card-interactive:hover { box-shadow: var(--shadow-lg); }

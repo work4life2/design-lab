@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "id": "broadsheet",
+    "name": "Broadsheet",
+    "tagline": "A product that reads like a well-edited newspaper: columns, rules, and serif authority.",
+    "anchor": "Newspaper broadsheet",
+    "mood": [
+      "editorial",
+      "authoritative",
+      "literate",
+      "timeless"
+    ],
+    "tags": [
+      "content",
+      "editorial",
+      "b2b"
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-02"
+  },
+  "principles": [
+    "Typography is the interface: serif headlines, generous measure, real hierarchy.",
+    "Rules, not boxes — horizontal lines structure the page like a printed column.",
+    "Ink-blue is the only color; it marks links and the primary action.",
+    "Content flows in reading order; nothing floats over it."
+  ],
+  "do": [
+    "Use the masthead and section rules",
+    "Write headlines as statements",
+    "Keep body text at 60–75 characters per line"
+  ],
+  "dont": [
+    "No rounded cards or shadows",
+    "No icons where a word works",
+    "No toasts — notices go inline at the top of the article"
+  ],
+  "color": {
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "defaultMode": "light",
+    "seeds": {
+      "primary": "#1f3a8a",
+      "neutral": {
+        "hue": 85,
+        "chroma": 0.012
+      }
+    },
+    "contrast": 0.8,
+    "overrides": {
+      "light": {
+        "bg": "#f6f1e7",
+        "surface": "#fbf8f1"
+      }
+    }
+  },
+  "type": {
+    "display": {
+      "family": "Newsreader",
+      "weights": [
+        500,
+        600,
+        700
+      ],
+      "fallback": "Georgia, serif"
+    },
+    "body": {
+      "family": "Source Serif 4",
+      "weights": [
+        400,
+        600
+      ],
+      "fallback": "Georgia, serif"
+    },
+    "mono": {
+      "family": "IBM Plex Mono",
+      "weights": [
+        400,
+        500
+      ],
+      "fallback": "ui-monospace, monospace"
+    },
+    "cjk": {
+      "family": "Noto Serif SC",
+      "weights": [
+        400,
+        600,
+        700
+      ],
+      "fallback": "serif"
+    },
+    "baseSize": 17,
+    "ratio": 1.333,
+    "displayWeight": 600,
+    "displayTracking": -0.02,
+    "displayCase": "none",
+    "displayLeading": 1.0,
+    "bodyLeading": 1.6
+  },
+  "shape": {
+    "radiusControl": 0,
+    "radiusCard": 0,
+    "borderWidth": 1
+  },
+  "elevation": "none",
+  "density": "comfortable",
+  "motion": {
+    "level": "subtle",
+    "enter": "fade",
+    "easing": "ease-out"
+  },
+  "components": {
+    "button": "underline",
+    "card": "ruled",
+    "input": "underline",
+    "surface": "paper",
+    "icons": "thin"
+  },
+  "layout": {
+    "nav": "masthead",
+    "hero": "editorial",
+    "features": "index-list",
+    "shell": "topbar",
+    "collection": "cards",
+    "contentWidth": "standard",
+    "align": "left"
+  },
+  "ux": {
+    "detail": "page",
+    "form": "single",
+    "feedback": "inline",
+    "primaryAction": "header",
+    "confirm": "modal",
+    "loading": "progressive",
+    "empty": "instructional"
+  },
+  "voice": {
+    "tone": "Measured, literate, declarative; headlines as statements",
+    "casing": "sentence",
+    "cta": {
+      "en": "Start reading your plan",
+      "zh": "开始阅读你的计划"
+    }
+  }
+}

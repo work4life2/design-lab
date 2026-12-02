@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.log
+exports/
+
+# screenshots are regenerable (npm run shoot); keep only the gallery thumbnail
+styles/*/shots/*
+!styles/*/shots/landing-desktop.png

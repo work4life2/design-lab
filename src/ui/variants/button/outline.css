@@ -1,0 +1,10 @@
+/* Outline: hairline borders everywhere; primary inverts on hover. Quiet, technical. */
+[data-button='outline'] .btn { font-weight: 500; }
+[data-button='outline'] .btn-primary { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+[data-button='outline'] .btn-primary:hover { background: var(--color-primary); border-color: var(--color-primary); color: var(--color-primary-fg); }
+[data-button='outline'] .btn-secondary { background: transparent; color: var(--color-fg); border-color: var(--color-border-strong); }
+[data-button='outline'] .btn-secondary:hover { border-color: var(--color-fg); }
+[data-button='outline'] .btn-ghost { color: var(--color-fg-muted); }
+[data-button='outline'] .btn-ghost:hover { color: var(--color-fg); background: var(--color-surface-2); }
+[data-button='outline'] .btn-danger { background: transparent; color: var(--color-danger); border-color: var(--color-danger); }
+[data-button='outline'] .btn-danger:hover { background: var(--color-danger-soft); }

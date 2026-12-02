@@ -1,0 +1,8 @@
+/* Grid: graph-paper lines — blueprint / technical. */
+[data-surface='grid'] body {
+  background-image:
+    linear-gradient(color-mix(in oklab, var(--color-border) 70%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in oklab, var(--color-border) 70%, transparent) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: -1px -1px;
+}

@@ -1,0 +1,9 @@
+/* Aurora: soft color fields from primary + accent behind everything. Pairs with glass cards. */
+[data-surface='aurora'] body {
+  background:
+    radial-gradient(60vw 50vh at 12% -10%, color-mix(in oklab, var(--color-primary) 28%, transparent), transparent 70%),
+    radial-gradient(50vw 50vh at 100% 10%, color-mix(in oklab, var(--color-accent) 22%, transparent), transparent 70%),
+    radial-gradient(70vw 60vh at 50% 120%, color-mix(in oklab, var(--color-primary) 16%, transparent), transparent 70%),
+    var(--color-bg);
+  background-attachment: fixed;
+}

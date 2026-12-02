@@ -1,0 +1,3 @@
+/* Flat: tonal block, no border, no shadow. Grouping by color only. */
+[data-card='flat'] .card { background: var(--color-surface-2); }
+[data-card='flat'] .card-interactive:hover { background: var(--color-surface-3); }

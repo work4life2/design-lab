@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "id": "halo-spatial",
+    "name": "Halo Spatial",
+    "tagline": "Depth without noise: frosted layers floating over soft light, like UI in a room.",
+    "anchor": "Glassmorphism spatial (visionOS-like depth)",
+    "mood": [
+      "luminous",
+      "futuristic",
+      "airy",
+      "premium"
+    ],
+    "tags": [
+      "launch",
+      "consumer",
+      "ai"
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-02"
+  },
+  "principles": [
+    "Layers communicate hierarchy: the closer a surface, the more opaque and brighter it is.",
+    "Light, not lines: separate with translucency and glow before borders.",
+    "Motion explains space — things scale in from depth rather than slide.",
+    "Keep the color field soft so content stays readable on every layer."
+  ],
+  "do": [
+    "Use glass only on surfaces above the aurora background",
+    "Let product visuals float with large shadows",
+    "Use spatial kanban for workflow"
+  ],
+  "dont": [
+    "No flat grey cards",
+    "No heavy black text on glass — use fg tokens",
+    "Do not stack more than two glass layers"
+  ],
+  "color": {
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "defaultMode": "dark",
+    "seeds": {
+      "primary": "#5eead4",
+      "accent": "#fb7185",
+      "neutral": {
+        "hue": 250,
+        "chroma": 0.02
+      }
+    },
+    "contrast": 0.7
+  },
+  "type": {
+    "display": {
+      "family": "Sora",
+      "weights": [
+        400,
+        600,
+        700
+      ],
+      "fallback": "system-ui, sans-serif"
+    },
+    "body": {
+      "family": "Inter",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "fallback": "system-ui, sans-serif"
+    },
+    "mono": {
+      "family": "Geist Mono",
+      "weights": [
+        400,
+        500
+      ],
+      "fallback": "ui-monospace, monospace"
+    },
+    "baseSize": 16,
+    "ratio": 1.25,
+    "displayWeight": 600,
+    "displayTracking": -0.035,
+    "displayCase": "none",
+    "displayLeading": 1.02,
+    "bodyLeading": 1.6
+  },
+  "shape": {
+    "radiusControl": 12,
+    "radiusCard": 24,
+    "borderWidth": 1
+  },
+  "elevation": "glow",
+  "density": "comfortable",
+  "motion": {
+    "level": "expressive",
+    "enter": "scale",
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  "components": {
+    "button": "solid",
+    "card": "glass",
+    "input": "boxed",
+    "surface": "aurora",
+    "icons": "light"
+  },
+  "layout": {
+    "nav": "bar",
+    "hero": "split",
+    "features": "alternating",
+    "shell": "rail",
+    "collection": "kanban",
+    "contentWidth": "wide",
+    "align": "left"
+  },
+  "ux": {
+    "detail": "drawer",
+    "form": "single",
+    "feedback": "toast",
+    "primaryAction": "header",
+    "confirm": "undo",
+    "loading": "skeleton",
+    "empty": "illustrative"
+  },
+  "voice": {
+    "tone": "Calm, confident, future-facing; short sentences",
+    "casing": "sentence"
+  }
+}

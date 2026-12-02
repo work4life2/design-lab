@@ -1,0 +1,14 @@
+/* Underline: editorial — text links with a rule; only the primary has a box. */
+[data-button='underline'] .btn { font-weight: 500; }
+[data-button='underline'] .btn-primary { background: var(--color-fg); color: var(--color-bg); border-radius: var(--radius-control); }
+[data-button='underline'] .btn-primary:hover { background: var(--color-primary); color: var(--color-primary-fg); }
+[data-button='underline'] .btn-secondary, [data-button='underline'] .btn-ghost, [data-button='underline'] .btn-danger {
+  background: transparent; padding-inline: 0.15em; border-radius: 0; height: auto; min-height: var(--control-h);
+  text-decoration: underline; text-underline-offset: 0.35em; text-decoration-thickness: 1px;
+}
+[data-button='underline'] .btn-secondary { color: var(--color-fg); }
+[data-button='underline'] .btn-ghost { color: var(--color-fg-muted); text-decoration-color: transparent; }
+[data-button='underline'] .btn-ghost:hover { color: var(--color-fg); text-decoration-color: currentColor; }
+[data-button='underline'] .btn-secondary:hover { color: var(--color-primary); text-decoration-thickness: 2px; }
+[data-button='underline'] .btn-danger { color: var(--color-danger); }
+[data-button='underline'] .btn-icon { text-decoration: none; padding: 0; width: var(--control-h); }

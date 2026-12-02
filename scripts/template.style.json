@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "id": "template",
+    "name": "Template",
+    "tagline": "A neutral starting point.",
+    "mood": [
+      "neutral",
+      "clear"
+    ],
+    "tags": [],
+    "status": "draft",
+    "createdAt": "2026-12-02"
+  },
+  "principles": [
+    "Hierarchy comes from type size and weight, never from boxes or color fills.",
+    "One accent color (signal red) is reserved for the single most important action or alert on screen.",
+    "Align everything to a visible grid; hairline rules separate, whitespace groups.",
+    "Numbers are first-class: tabular figures, right-aligned, mono for IDs."
+  ],
+  "do": [
+    "Use flush-left, ragged-right text",
+    "Prefer tables and lists over cards for data",
+    "Let headlines run large and tight"
+  ],
+  "dont": [
+    "No gradients, no drop shadows, no rounded pills",
+    "Never use red for decoration",
+    "No centered body copy"
+  ],
+  "color": {
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "defaultMode": "light",
+    "seeds": {
+      "primary": "#e3120b",
+      "accent": "#111111",
+      "neutral": {
+        "hue": 90,
+        "chroma": 0.004
+      }
+    },
+    "contrast": 0.9
+  },
+  "type": {
+    "display": {
+      "family": "Inter Tight",
+      "weights": [
+        500,
+        700,
+        800
+      ],
+      "fallback": "Helvetica Neue, Arial, sans-serif"
+    },
+    "body": {
+      "family": "Inter",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "fallback": "Helvetica Neue, Arial, sans-serif"
+    },
+    "mono": {
+      "family": "IBM Plex Mono",
+      "weights": [
+        400,
+        500
+      ],
+      "fallback": "ui-monospace, monospace"
+    },
+    "baseSize": 15,
+    "ratio": 1.333,
+    "displayWeight": 700,
+    "displayTracking": -0.04,
+    "displayCase": "none",
+    "displayLeading": 0.95,
+    "bodyLeading": 1.5
+  },
+  "shape": {
+    "radiusControl": 0,
+    "radiusCard": 0,
+    "borderWidth": 1
+  },
+  "elevation": "border",
+  "density": "compact",
+  "motion": {
+    "level": "subtle",
+    "enter": "fade",
+    "easing": "cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "components": {
+    "button": "outline",
+    "card": "ruled",
+    "input": "underline",
+    "surface": "flat",
+    "icons": "regular"
+  },
+  "layout": {
+    "nav": "bar",
+    "hero": "split",
+    "features": "grid",
+    "shell": "sidebar",
+    "collection": "cards",
+    "contentWidth": "wide",
+    "align": "left"
+  },
+  "ux": {
+    "detail": "drawer",
+    "form": "single",
+    "feedback": "toast",
+    "primaryAction": "header",
+    "confirm": "inline",
+    "loading": "progressive",
+    "empty": "minimal"
+  },
+  "voice": {
+    "tone": "Terse, factual, no exclamation marks; numbers over adjectives",
+    "casing": "sentence"
+  }
+}

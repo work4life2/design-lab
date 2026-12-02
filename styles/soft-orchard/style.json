@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "id": "soft-orchard",
+    "name": "Soft Orchard",
+    "tagline": "A warm, tactile companion app — rounded, generous, and a little bit joyful.",
+    "anchor": "Botanical apothecary × consumer mobile app",
+    "mood": [
+      "warm",
+      "friendly",
+      "calm",
+      "tactile"
+    ],
+    "tags": [
+      "consumer",
+      "mobile",
+      "wellbeing"
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-02"
+  },
+  "principles": [
+    "Every screen should feel like it was designed for a thumb first.",
+    "Softness carries meaning: round shapes for things you touch, serif headlines for things you read.",
+    "Celebrate progress — completion states get color and motion, errors stay gentle.",
+    "One primary action per screen, always reachable."
+  ],
+  "do": [
+    "Use the serif only for headlines and big numbers",
+    "Give cards room to breathe; airy spacing",
+    "Prefer undo over confirmation dialogs"
+  ],
+  "dont": [
+    "No sharp corners on interactive elements",
+    "No dense tables",
+    "Never use pure black text"
+  ],
+  "color": {
+    "modes": [
+      "light"
+    ],
+    "defaultMode": "light",
+    "seeds": {
+      "primary": "#2f6b4f",
+      "accent": "#f2a541",
+      "neutral": {
+        "hue": 70,
+        "chroma": 0.014
+      }
+    },
+    "contrast": 0.55
+  },
+  "type": {
+    "display": {
+      "family": "Fraunces",
+      "weights": [
+        500,
+        600,
+        700
+      ],
+      "fallback": "Georgia, serif"
+    },
+    "body": {
+      "family": "DM Sans",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "fallback": "system-ui, sans-serif"
+    },
+    "mono": {
+      "family": "DM Mono",
+      "weights": [
+        400,
+        500
+      ],
+      "fallback": "ui-monospace, monospace"
+    },
+    "baseSize": 16,
+    "ratio": 1.25,
+    "displayWeight": 600,
+    "displayTracking": -0.025,
+    "displayCase": "none",
+    "displayLeading": 1.05,
+    "bodyLeading": 1.6
+  },
+  "shape": {
+    "radiusControl": 999,
+    "radiusCard": 24,
+    "borderWidth": 1
+  },
+  "elevation": "soft",
+  "density": "airy",
+  "motion": {
+    "level": "expressive",
+    "enter": "stagger",
+    "easing": "cubic-bezier(0.34, 1.4, 0.64, 1)"
+  },
+  "components": {
+    "button": "pill",
+    "card": "elevated",
+    "input": "filled",
+    "surface": "paper",
+    "icons": "duotone"
+  },
+  "layout": {
+    "nav": "floating",
+    "hero": "centered",
+    "features": "bento",
+    "shell": "tabbar",
+    "collection": "cards",
+    "contentWidth": "standard",
+    "align": "center"
+  },
+  "ux": {
+    "detail": "page",
+    "form": "wizard",
+    "feedback": "toast",
+    "primaryAction": "fab",
+    "confirm": "undo",
+    "loading": "skeleton",
+    "empty": "illustrative"
+  },
+  "voice": {
+    "tone": "Warm, encouraging, plain words; a light touch of delight, never cutesy",
+    "casing": "sentence",
+    "cta": {
+      "en": "Plant your first plan",
+      "zh": "种下第一份计划"
+    }
+  }
+}

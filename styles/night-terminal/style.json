@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "id": "night-terminal",
+    "name": "Night Terminal",
+    "tagline": "For people who live in the keyboard: amber on black, zero chrome, everything one keystroke away.",
+    "anchor": "Terminal / CLI tool",
+    "mood": [
+      "technical",
+      "focused",
+      "nocturnal",
+      "efficient"
+    ],
+    "tags": [
+      "developer",
+      "power-user",
+      "dashboard"
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-02"
+  },
+  "principles": [
+    "Keyboard first: every action reachable from the command palette; the mouse is optional.",
+    "Monospace is the voice — use it for labels, data and headlines alike.",
+    "Information density over decoration; one amber accent, everything else greyscale.",
+    "System feedback lives in the status bar, never in pop-ups."
+  ],
+  "do": [
+    "Show shortcuts next to actions",
+    "Use lowercase labels",
+    "Group by state, triage-style"
+  ],
+  "dont": [
+    "No illustrations or gradients",
+    "No rounded pills",
+    "No modal-heavy flows except destructive confirms"
+  ],
+  "color": {
+    "modes": [
+      "dark"
+    ],
+    "defaultMode": "dark",
+    "seeds": {
+      "primary": "#ffb000",
+      "accent": "#3ddc84",
+      "neutral": {
+        "hue": 80,
+        "chroma": 0.006
+      }
+    },
+    "contrast": 0.85
+  },
+  "type": {
+    "display": {
+      "family": "JetBrains Mono",
+      "weights": [
+        500,
+        700,
+        800
+      ],
+      "fallback": "ui-monospace, monospace"
+    },
+    "body": {
+      "family": "IBM Plex Sans",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "fallback": "system-ui, sans-serif"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": [
+        400,
+        500
+      ],
+      "fallback": "ui-monospace, monospace"
+    },
+    "baseSize": 14,
+    "ratio": 1.2,
+    "displayWeight": 700,
+    "displayTracking": -0.03,
+    "displayCase": "none",
+    "displayLeading": 1.05,
+    "bodyLeading": 1.55
+  },
+  "shape": {
+    "radiusControl": 3,
+    "radiusCard": 4,
+    "borderWidth": 1
+  },
+  "elevation": "border",
+  "density": "compact",
+  "motion": {
+    "level": "subtle",
+    "enter": "fade",
+    "easing": "steps(6, end)"
+  },
+  "components": {
+    "button": "outline",
+    "card": "outlined",
+    "input": "boxed",
+    "surface": "grid",
+    "icons": "bold"
+  },
+  "layout": {
+    "nav": "minimal",
+    "hero": "minimal",
+    "features": "grid",
+    "shell": "command",
+    "collection": "grouped-list",
+    "contentWidth": "standard",
+    "align": "left"
+  },
+  "ux": {
+    "detail": "modal",
+    "form": "conversational",
+    "feedback": "statusbar",
+    "primaryAction": "command",
+    "confirm": "modal",
+    "loading": "spinner",
+    "empty": "instructional"
+  },
+  "voice": {
+    "tone": "Terse, lowercase, command-like; verbs first",
+    "casing": "lower",
+    "cta": {
+      "en": "$ kestrel init",
+      "zh": "$ kestrel init"
+    }
+  }
+}

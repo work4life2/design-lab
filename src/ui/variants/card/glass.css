@@ -1,0 +1,8 @@
+/* Glass: translucent surface + blur + inner highlight. Needs a non-flat page surface to shine. */
+[data-card='glass'] .card {
+  background: color-mix(in oklab, var(--color-surface) 62%, transparent);
+  backdrop-filter: blur(18px) saturate(1.4);
+  border: 1px solid color-mix(in oklab, var(--color-fg) 12%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in oklab, white 25%, transparent), var(--shadow-md);
+}
+[data-card='glass'] .card-interactive:hover { background: color-mix(in oklab, var(--color-surface) 78%, transparent); }

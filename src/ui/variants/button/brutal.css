@@ -1,0 +1,10 @@
+/* Brutal: thick ink border + hard offset shadow that collapses on press. Loud, tactile. */
+[data-button='brutal'] .btn { border: max(2px, var(--border-w)) solid var(--color-fg); font-weight: 700; }
+[data-button='brutal'] .btn-primary { background: var(--color-primary); color: var(--color-primary-fg); box-shadow: 3px 3px 0 0 var(--color-fg); }
+[data-button='brutal'] .btn-secondary { background: var(--color-surface); color: var(--color-fg); box-shadow: 3px 3px 0 0 var(--color-fg); }
+[data-button='brutal'] .btn-accent, [data-button='brutal'] .btn-primary:hover { background: var(--color-accent); color: var(--color-accent-fg); }
+[data-button='brutal'] .btn-secondary:hover { background: var(--color-surface-2); }
+[data-button='brutal'] .btn-primary:active, [data-button='brutal'] .btn-secondary:active { transform: translate(3px, 3px); box-shadow: 0 0 0 0 var(--color-fg); }
+[data-button='brutal'] .btn-ghost { border-color: transparent; color: var(--color-fg); }
+[data-button='brutal'] .btn-ghost:hover { border-color: var(--color-fg); }
+[data-button='brutal'] .btn-danger { background: var(--color-danger); color: var(--color-surface); box-shadow: 3px 3px 0 0 var(--color-fg); }

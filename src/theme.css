@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/*
+ * Theme contract. Every value here is a placeholder: the active style overwrites these
+ * custom properties on <html> at runtime (src/engine/StyleProvider.tsx).
+ * Default Tailwind palettes are removed on purpose — patterns may ONLY use semantic tokens,
+ * so they re-skin correctly under every style.
+ */
+@theme {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-bg: #888;
+  --color-surface: #888;
+  --color-surface-2: #888;
+  --color-surface-3: #888;
+  --color-border: #888;
+  --color-border-strong: #888;
+  --color-fg: #888;
+  --color-fg-muted: #888;
+  --color-fg-subtle: #888;
+  --color-primary: #888;
+  --color-primary-fg: #888;
+  --color-primary-hover: #888;
+  --color-primary-soft: #888;
+  --color-primary-soft-fg: #888;
+  --color-accent: #888;
+  --color-accent-fg: #888;
+  --color-success: #888;
+  --color-success-soft: #888;
+  --color-warning: #888;
+  --color-warning-soft: #888;
+  --color-danger: #888;
+  --color-danger-soft: #888;
+  --color-ring: #888;
+  --color-overlay: #888;
+  --color-primary-50: #888;
+  --color-primary-100: #888;
+  --color-primary-200: #888;
+  --color-primary-300: #888;
+  --color-primary-400: #888;
+  --color-primary-500: #888;
+  --color-primary-600: #888;
+  --color-primary-700: #888;
+  --color-primary-800: #888;
+  --color-primary-900: #888;
+  --color-primary-950: #888;
+  --color-neutral-50: #888;
+  --color-neutral-100: #888;
+  --color-neutral-200: #888;
+  --color-neutral-300: #888;
+  --color-neutral-400: #888;
+  --color-neutral-500: #888;
+  --color-neutral-600: #888;
+  --color-neutral-700: #888;
+  --color-neutral-800: #888;
+  --color-neutral-900: #888;
+  --color-neutral-950: #888;
+
+  --font-*: initial;
+  --font-display: system-ui;
+  --font-body: system-ui;
+  --font-mono: ui-monospace, monospace;
+  --font-sans: system-ui;
+
+  --radius-*: initial;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-pill: 9999px;
+
+  --shadow-*: initial;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+
+  --spacing: 0.25rem;
+}
+
+@import "./ui/ui.css";

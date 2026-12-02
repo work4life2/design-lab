@@ -1,0 +1,5 @@
+[data-input='boxed'] .input { background: var(--color-surface); border-color: var(--color-border-strong); }
+[data-input='boxed'] .input:hover { border-color: var(--color-fg-subtle); }
+[data-input='boxed'] .input:focus { border-color: var(--color-ring); box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-ring) 25%, transparent); }
+[data-elevation='hard'][data-input='boxed'] .input { border: max(2px, var(--border-w)) solid var(--color-fg); }
+[data-elevation='hard'][data-input='boxed'] .input:focus { box-shadow: 3px 3px 0 0 var(--color-fg); }
